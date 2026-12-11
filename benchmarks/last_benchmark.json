@@ -1,0 +1,45 @@
+{
+  "cost": {
+    "pricing_known": false,
+    "total_estimated_usd": 0.0
+  },
+  "ingestion": {
+    "chunks_per_s": 5281.22,
+    "docs_per_s": 5281.22,
+    "total_s": 0.0034
+  },
+  "latencies_ms": {
+    "end_to_end": {
+      "mean": 0.749,
+      "p50": 0.73,
+      "p95": 0.88
+    },
+    "generation": {
+      "mean": 0.084,
+      "p50": 0.082,
+      "p95": 0.107
+    },
+    "rerank": {
+      "mean": 0.072,
+      "p50": 0.071,
+      "p95": 0.085
+    },
+    "retrieval": {
+      "mean": 0.367,
+      "p50": 0.353,
+      "p95": 0.441
+    }
+  },
+  "n_chunks": 18,
+  "n_documents": 18,
+  "n_queries": 51,
+  "name": "builtin-mock-full",
+  "repeat": 1,
+  "timestamp": "2026-09-18T20:02:11.403206+00:00",
+  "token_usage": {
+    "input_tokens_mean": 604.69,
+    "input_tokens_total": 30839,
+    "output_tokens_mean": 261.14,
+    "output_tokens_total": 13318
+  }
+}
